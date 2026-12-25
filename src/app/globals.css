@@ -1,0 +1,14 @@
+:root { --ink:#17251f; --paper:#eef2ef; --card:#fff; --line:#cfd8d2; --green:#1f6f4a; --warn:#8a5300; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans Ethiopic",system-ui,sans-serif; line-height:1.6; }
+main { max-width:480px; margin:0 auto; padding:16px; }
+h1 { font-size:1.35rem; margin:0 0 4px; } h2 { font-size:1.05rem; margin:24px 0 8px; }
+input,textarea,select,button,.btn { font:inherit; width:100%; padding:10px 12px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--ink); }
+button,.btn { display:block; text-align:center; text-decoration:none; cursor:pointer; }
+button.primary,.btn.primary { background:var(--green); border-color:var(--green); color:#fff; }
+button:disabled { opacity:.5; }
+textarea,input,select { margin-bottom:8px; }
+.row { display:flex; gap:8px; align-items:center; padding:8px 0; border-bottom:1px solid var(--line); }
+.row span { flex:1; } .row input { width:90px; margin:0; } .row button { width:auto; }
+.status { color:var(--warn); }
+img { max-width:100%; border-radius:8px; }
