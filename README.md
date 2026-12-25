@@ -9,4 +9,4 @@
 5. Open the site with internet, sign in, open the meeting screen and reload once. Then test offline.
 
 Prototype limits: use fake data only. Any signed-in user can read and change everything,
-and short PIN hashes are stored on the phone, so they can be cracked.
+and short PIN hashes are stored on the phone, so they can be 
